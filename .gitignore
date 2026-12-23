@@ -1,0 +1,28 @@
+# Terraform generated files
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+crash.*.log
+
+# Local configuration and secrets
+*.tfvars
+!terraform.tfvars.example
+*.pem
+*.key
+.env
+.aws/
+
+# Installers & archives
+*.zip
+aws/
+
+# Ansible generated files
+ansible/inventory.ini
+ansible/instance_ips.json
+*.retry
+
+# Python generated files
+__pycache__/
+*.pyc

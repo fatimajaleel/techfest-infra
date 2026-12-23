@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <title>FJWU Tech Fest 2026</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: #071917;
+      color: #f0fdf4;
+      line-height: 1.6;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 8%;
+      background: #0b2924;
+      border-bottom: 1px solid #134e4a;
+    }
+    .logo {
+      font-size: 20px;
+      font-weight: 700;
+      color: #f5c451;
+      letter-spacing: 0.5px;
+    }
+    nav a {
+      color: #d1fae5;
+      text-decoration: none;
+      margin-left: 24px;
+      font-size: 15px;
+    }
+    .hero {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 40px;
+      align-items: center;
+      padding: 75px 8%;
+      background: linear-gradient(135deg, #0b2924 0%, #071917 65%);
+    }
+    .badge {
+      display: inline-block;
+      color: #f5c451;
+      border: 1px solid #f5c451;
+      border-radius: 999px;
+      padding: 5px 14px;
+      font-size: 12px;
+      letter-spacing: 1px;
+      margin-bottom: 18px;
+    }
+    .hero h1 {
+      font-size: clamp(36px, 5vw, 56px);
+      line-height: 1.1;
+      margin-bottom: 16px;
+    }
+    .hero h1 span { color: #10b981; }
+    .hero p {
+      color: #a7f3d0;
+      margin-bottom: 26px;
+      max-width: 520px;
+    }
+    .btn {
+      display: inline-block;
+      background: #f5c451;
+      color: #071917;
+      padding: 12px 26px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 700;
+    }
+    .server-card {
+      background: #0d332d;
+      border: 1px solid #10b981;
+      border-radius: 14px;
+      padding: 28px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+    }
+    .server-card h3 {
+      color: #f5c451;
+      margin-bottom: 14px;
+      font-size: 18px;
+    }
+    .server-row {
+      display: flex;
+      justify-content: space-between;
+      padding: 10px 0;
+      border-bottom: 1px solid #134e4a;
+      font-size: 15px;
+    }
+    .server-row:last-child { border-bottom: none; }
+    .server-val {
+      color: #34d399;
+      font-weight: 700;
+    }
+    .section {
+      padding: 60px 8%;
+      text-align: center;
+    }
+    .section h2 {
+      font-size: 32px;
+      margin-bottom: 10px;
+      color: #f5c451;
+    }
+    .section-intro {
+      color: #a7f3d0;
+      margin-bottom: 34px;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: #0b2924;
+      border: 1px solid #134e4a;
+      border-radius: 12px;
+      padding: 26px 20px;
+      text-align: left;
+    }
+    .card h3 {
+      color: #34d399;
+      margin-bottom: 10px;
+    }
+    .card p { color: #d1fae5; font-size: 14px; }
+    footer {
+      text-align: center;
+      padding: 26px;
+      background: #0b2924;
+      border-top: 1px solid #134e4a;
+      color: #6ee7b7;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">FJWU TECH FEST</div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#events">Tracks</a>
+      <a href="#server">Status</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <div>
+      <div class="badge">ANNUAL TECHNOLOGY FESTIVAL</div>
+      <h1>TECH FEST <span>2026</span></h1>
+      <p>
+        Welcome to Fatima Jinnah Women University's annual technology showcase.
+        Explore innovation, compete in software challenges, and see cloud automation in action.
+      </p>
+      <a href="#events" class="btn">Explore Tracks</a>
+    </div>
+
+    <div class="server-card" id="server">
+      <h3>Live Server Identity</h3>
+      <div class="server-row">
+        <span>Serving Node</span>
+        <span class="server-val">{{ inventory_hostname }}</span>
+      </div>
+      <div class="server-row">
+        <span>EC2 Hostname</span>
+        <span class="server-val">{{ ansible_hostname }}</span>
+      </div>
+      <div class="server-row">
+        <span>Web Server</span>
+        <span class="server-val">Nginx</span>
+      </div>
+      <div class="server-row">
+        <span>Provisioned By</span>
+        <span class="server-val">Terraform + Ansible</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="events">
+    <h2>Featured Tracks</h2>
+    <p class="section-intro">Discover opportunities to learn, build, and compete.</p>
+    <div class="cards">
+      <div class="card">
+        <h3>AI &amp; Data Science</h3>
+        <p>Hands-on workshops covering machine learning, applied AI, and analytics.</p>
+      </div>
+      <div class="card">
+        <h3>Cloud &amp; DevOps</h3>
+        <p>Build automated, scalable architectures using AWS, Terraform, and Ansible.</p>
+      </div>
+      <div class="card">
+        <h3>Web &amp; Mobile Expo</h3>
+        <p>Showcase student-built web platforms, apps, and digital solutions.</p>
+      </div>
+      <div class="card">
+        <h3>Coding Competition</h3>
+        <p>Test your problem-solving and algorithmic skills against university teams.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2026 Fatima Jinnah Women University — Tech Fest</p>
+    <p>Automated AWS Infrastructure · Deployed via Terraform &amp; Ansible</p>
+  </footer>
+</body>
+</html>
